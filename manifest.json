@@ -1,6 +1,6 @@
 {
-  "short_name": "🧛V.A.M.P.🦇",
-  "name": "V.A.M.P. 🦇 ven a mi puerta 🚴BiciMensajería 📦Envíos 🛍️Delivery 🗺️CDMX",
+  "short_name": "V.A.M.P.🦇",
+  "name": "V.A.M.P. 🦇 ven a mi puerta",
   "description": "🧛 V.A.M.P. 🦇 ven a mi puerta 🚴 BiciMensajería 📦 Envíos 🛍️ Delivery 🗺️ CDMX ✆ 5577505873",
   "icons": [
     {
@@ -16,10 +16,10 @@
       "purpose": "any maskable"
     }
   ],
-  "start_url": "/?m=1",
+  "start_url": "/",
   "background_color": "#000000",
   "display": "standalone",
   "scope": "/",
-  "theme_color": "#c1981a",
+  "theme_color": "#00ff00",
   "orientation": "portrait"
 }
