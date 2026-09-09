@@ -1,25 +1,46 @@
 {
   "short_name": "V.A.M.P.🦇",
   "name": "V.A.M.P. 🦇 ven a mi puerta",
-  "description": "🧛 V.A.M.P. 🦇 ven a mi puerta 🚴 BiciMensajería 📦 Envíos 🛍️ Delivery 🗺️ CDMX ✆ 5577505873",
+  "description": "🚴 BiciMensajería 📦 Envíos 🛍️ Delivery 🗺️ CDMX ✆ 5577505873",
+  "id": "https://5577505873.blogspot.com/",
+  "start_url": "https://5577505873.blogspot.com/",
+  "scope": "https://5577505873.blogspot.com/",
+  "display": "standalone",
+  "background_color": "#000000",
+  "theme_color": "#00ff00",
   "icons": [
     {
       "src": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgXTu9SpZrE5FYk6CsNgSiYBkMEyKp1yfQ_AZxxRT7F_qFRnfWr_k2HT7tfcMe1p9c__DKTTJAK-xgoU0dzDZUXTsJoT1qiIhf8_Oxs-TVRAmdDYL-mgx6N4TndLg3QdjHUxGHW5FkcUiv9r7EXps51eafhIPFMqmioBh-SMJBUbrepWZNNIxfAy6pidPs/s1600/VAMP_AV_logo192.png",
       "type": "image/png",
       "sizes": "192x192",
-      "purpose": "any maskable"
+      "purpose": "any"
     },
     {
       "src": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgIjyVX7p7SbaX3E3qao-2OiWeJwsEr7f_n_Gz9uAUGxJyHSDaAJ1p7o4zlTUU6h6lvY1GfGbOfD61CzgNOS_s92wtOzjo5lpte8-F_V2Cy9sqAp9v6iCiPgaZmeo69xtakHDPzmAbG42vKcsLTb8thP1PZKsEpaLbQsIiOt44kHe7fB4lkgEErm3Gxy0U/s1600/VAMP_AV_logo512.png",
       "type": "image/png",
       "sizes": "512x512",
-      "purpose": "any maskable"
+      "purpose": "any"
+    },
+    {
+      "src": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgIjyVX7p7SbaX3E3qao-2OiWeJwsEr7f_n_Gz9uAUGxJyHSDaAJ1p7o4zlTUU6h6lvY1GfGbOfD61CzgNOS_s92wtOzjo5lpte8-F_V2Cy9sqAp9v6iCiPgaZmeo69xtakHDPzmAbG42vKcsLTb8thP1PZKsEpaLbQsIiOt44kHe7fB4lkgEErm3Gxy0U/s1600/VAMP_AV_logo512.png",
+      "type": "image/png",
+      "sizes": "512x512",
+      "purpose": "maskable"
     }
   ],
-  "start_url": "/",
-  "background_color": "#000000",
-  "display": "standalone",
-  "scope": "/",
-  "theme_color": "#00ff00",
-  "orientation": "portrait"
+  "screenshots": [
+    {
+      "src": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhPboktUp3K5hDurdt1aohaE0UzQVHlXXM2wrePXP-Ecp-3lFGEGKUzcgywWXF4YHD2T90z8cjaXX54XeEeeKC-P03dpStrTVkwhqEw397WWtiwGLFWme-4HyL379ywGcSGtZkSC8tV5cIGVA0kfO9ZY0pkDo_aHAx77aS4oYwWDlbY8A/s1600/VAMP_YT-banner_2026.png",
+      "sizes": "1280x720",
+      "type": "image/png",
+      "form_factor": "wide",
+      "label": "Vista previa Escritorio V.A.M.P."
+    },
+    {
+      "src": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgIjyVX7p7SbaX3E3qao-2OiWeJwsEr7f_n_Gz9uAUGxJyHSDaAJ1p7o4zlTUU6h6lvY1GfGbOfD61CzgNOS_s92wtOzjo5lpte8-F_V2Cy9sqAp9v6iCiPgaZmeo69xtakHDPzmAbG42vKcsLTb8thP1PZKsEpaLbQsIiOt44kHe7fB4lkgEErm3Gxy0U/s1600/VAMP_AV_logo512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "label": "Vista previa Móvil V.A.M.P."
+    }
+  ]
 }
