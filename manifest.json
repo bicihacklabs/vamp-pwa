@@ -1,13 +1,17 @@
 {
-  "short_name": "V.A.M.P.🦇",
-  "name": "V.A.M.P. 🦇 ven a mi puerta",
-  "description": "🚴mensajería 📦envíos 🛍️delivery 🛒e-commerce 🗺️CDMX ✆5577505873",
   "id": "https://5577505873.blogspot.com/",
-  "start_url": "https://5577505873.blogspot.com/",
+  "name": "V.A.M.P. 🦇 ven a mi puerta",
+  "short_name": "V.A.M.P.🦇",
+  "description": "🚴mensajería 📦envíos 🛍️delivery 🛒e-commerce 🗺️CDMX ✆5577505873",
+  "lang": "es-MX",
+  "dir": "ltr",
+  "start_url": "https://5577505873.blogspot.com/?source=pwa",
   "scope": "https://5577505873.blogspot.com/",
   "display": "standalone",
+  "orientation": "any",
   "background_color": "#ca0000",
   "theme_color": "#000066",
+  "categories": ["bikemessenger", "bikecourier", "delivery", "web-app"],
   "icons": [
     {
       "src": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgXTu9SpZrE5FYk6CsNgSiYBkMEyKp1yfQ_AZxxRT7F_qFRnfWr_k2HT7tfcMe1p9c__DKTTJAK-xgoU0dzDZUXTsJoT1qiIhf8_Oxs-TVRAmdDYL-mgx6N4TndLg3QdjHUxGHW5FkcUiv9r7EXps51eafhIPFMqmioBh-SMJBUbrepWZNNIxfAy6pidPs/s1600/VAMP_AV_logo192.png",
@@ -40,7 +44,23 @@
       "src": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiKDLP6yPhuPaPq3_okjrn3m4bznzazYPIpssYVfLCKaTpML40NrVWcvlLYRuY3ZxOpXDhYqSRr7__90cSA_FS8gE0qvzPqwEjNGUwXTcAvffaJqHMGio0BVABBp9AmDp4ha-JUijuKGiPRv6IMWirfLOTFM5G0xDcHVyrLYpb7nhao5g/s1600/VAMP_delivery.png",
       "sizes": "512x512",
       "type": "image/png",
+      "form_factor": "narrow",
       "label": "Vista previa Móvil V.A.M.P."
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Pedir delivery",
+      "short_name": "Delivery",
+      "description": "Solicita una entrega local",
+      "url": "https://5577505873.blogspot.com/2026/03/delivery.html?source=shortcut",
+      "icons": [
+        {
+          "src": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgXTu9SpZrE5FYk6CsNgSiYBkMEyKp1yfQ_AZxxRT7F_qFRnfWr_k2HT7tfcMe1p9c__DKTTJAK-xgoU0dzDZUXTsJoT1qiIhf8_Oxs-TVRAmdDYL-mgx6N4TndLg3QdjHUxGHW5FkcUiv9r7EXps51eafhIPFMqmioBh-SMJBUbrepWZNNIxfAy6pidPs/s1600/VAMP_AV_logo192.png",
+          "type": "image/png",
+          "sizes": "192x192"
+        }
+      ]
     }
   ]
 }
